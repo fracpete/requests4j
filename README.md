@@ -346,6 +346,6 @@ Use the following dependency in your `pom.xml`:
     <dependency>
       <groupId>com.github.fracpete</groupId>
       <artifactId>requests4j</artifactId>
-      <version>0.2.6</version>
+      <version>0.3.0</version>
     </dependency>
 ```
