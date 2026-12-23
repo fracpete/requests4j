@@ -1,6 +1,6 @@
 /*
  * FileResponse.java
- * Copyright (C) 2019-2024 University of Waikato, Hamilton, NZ
+ * Copyright (C) 2019-2026 University of Waikato, Hamilton, NZ
  */
 
 package com.github.fracpete.requests4j.response;
@@ -39,7 +39,7 @@ public class FileResponse
    * Initializes the response.
    *
    * @param outputFilename 	the file to write the response to
-   * @param bufferSize 	the buffer size, use <= 0 for default
+   * @param bufferSize 	the buffer size, use &lt;= 0 for default
    */
   public FileResponse(String outputFilename, int bufferSize) {
     this(new File(outputFilename), bufferSize);
@@ -58,7 +58,7 @@ public class FileResponse
    * Initializes the response.
    *
    * @param outputFile 	the file to write the response to
-   * @param bufferSize 	the buffer size, use <= 0 for default
+   * @param bufferSize 	the buffer size, use &lt;= 0 for default
    */
   public FileResponse(File outputFile, int bufferSize) {
     if (bufferSize <= 0)

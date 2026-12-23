@@ -1,6 +1,6 @@
 /*
  * ByteArrayRequestBody.java
- * Copyright (C) 2020 University of Waikato, Hamilton, NZ
+ * Copyright (C) 2020-2026 University of Waikato, Hamilton, NZ
  */
 
 package com.github.fracpete.requests4j.core;
@@ -28,7 +28,7 @@ public class ByteArrayRequestBody
   protected byte[] m_Data;
 
   /**
-   * Initializes the the request body.
+   * Initializes the request body.
    *
    * @param mediaType	the media type
    * @param data	the data

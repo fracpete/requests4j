@@ -1,6 +1,6 @@
 /*
  * Server.java
- * Copyright (C) 2019 University of Waikato, Hamilton, NZ
+ * Copyright (C) 2019-2026 University of Waikato, Hamilton, NZ
  */
 
 package com.github.fracpete.requests4j.test;
@@ -58,7 +58,7 @@ public class Server {
   }
 
   /**
-   * Starts the server: <port> <path> <handler-class>
+   * Starts the server: {port} {path} {handler-class}
    *
    * @param args	the options
    * @throws Exception	if starting server fails

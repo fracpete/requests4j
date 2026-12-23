@@ -16,9 +16,10 @@ this library easy to use.
   [Apache's HttpClient](http://hc.apache.org/httpcomponents-client-ga/) for doing 
   the actual work.
 * Version 0.2.0 replaced [Apache's HttpClient](http://hc.apache.org/httpcomponents-client-ga/)
-  with [Square's OkHttp](https://square.github.io/okhttp/). This was unfortunately
+  with [Square's OkHttp](https://lysine.dev/okhttp/). This was unfortunately
   necessary as Android ships with an outdated version of Apache's HttpClient, 
   resulting in method signature errors.
+* Starting with version 0.3.0 Java 17 is required as minimum for compilation.
 
 
 ## Usage

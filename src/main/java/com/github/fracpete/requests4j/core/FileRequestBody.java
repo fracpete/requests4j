@@ -1,13 +1,12 @@
 /*
  * FileRequestBody.java
- * Copyright (C) 2020 University of Waikato, Hamilton, NZ
+ * Copyright (C) 2020-2026 University of Waikato, Hamilton, NZ
  */
 
 package com.github.fracpete.requests4j.core;
 
 import okhttp3.MediaType;
 import okhttp3.RequestBody;
-import okhttp3.internal.Util;
 import okio.BufferedSink;
 import okio.Okio;
 import okio.Source;
@@ -32,7 +31,7 @@ public class FileRequestBody
   protected String m_Filename;
 
   /**
-   * Initializes the the request body.
+   * Initializes the request body.
    *
    * @param mediaType	the media type
    * @param filename	the data

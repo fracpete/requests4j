@@ -1,18 +1,21 @@
 /*
  * MediaTypeHelper.java
- * Copyright (C) 2013-2024 University of Waikato, Hamilton, New Zealand
+ * Copyright (C) 2013-2026 University of Waikato, Hamilton, New Zealand
  */
 package com.github.fracpete.requests4j.core;
 
 import okhttp3.MediaType;
 import org.apache.tika.detect.Detector;
+import org.apache.tika.io.TikaInputStream;
 import org.apache.tika.metadata.Metadata;
 import org.apache.tika.metadata.TikaCoreProperties;
 import org.apache.tika.parser.AutoDetectParser;
+import org.apache.tika.parser.ParseContext;
 
 import java.io.BufferedInputStream;
 import java.io.File;
 import java.io.FileInputStream;
+import java.nio.file.Path;
 
 /**
  * Helper class for media types.
@@ -53,20 +56,24 @@ public class MediaTypeHelper {
     org.apache.tika.mime.MediaType 	result;
     FileInputStream             	fis;
     BufferedInputStream 		bis;
+    TikaInputStream			tis;
     AutoDetectParser 			parser;
     Detector 				detector;
     Metadata 				md;
+    ParseContext 			context;
 
     fis = null;
     bis = null;
     try {
+      context  = new ParseContext();
+      md       = new Metadata();
+      md.add(TikaCoreProperties.RESOURCE_NAME_KEY, filename);
       fis      = new FileInputStream(filename);
+      tis      = TikaInputStream.get(Path.of(filename), md);
       bis      = new BufferedInputStream(fis);
       parser   = new AutoDetectParser();
       detector = parser.getDetector();
-      md       = new Metadata();
-      md.add(TikaCoreProperties.RESOURCE_NAME_KEY, filename);
-      result = detector.detect(bis, md);
+      result = detector.detect(tis, md, context);
       bis.close();
       return MediaType.parse(result.toString());
     }

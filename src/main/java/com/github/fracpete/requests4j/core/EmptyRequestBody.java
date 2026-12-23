@@ -1,6 +1,6 @@
 /*
  * EmptyRequestBody.java
- * Copyright (C) 2020 University of Waikato, Hamilton, NZ
+ * Copyright (C) 2020-2026 University of Waikato, Hamilton, NZ
  */
 
 package com.github.fracpete.requests4j.core;
@@ -22,7 +22,7 @@ public class EmptyRequestBody
   extends RequestBody {
 
   /**
-   * Initializes the the request body.
+   * Initializes the request body.
    */
   public EmptyRequestBody() {
   }
