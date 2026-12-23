@@ -1,6 +1,6 @@
 /*
  * DownloadWekaAsStream.java
- * Copyright (C) 2019 University of Waikato, Hamilton, NZ
+ * Copyright (C) 2019-2026 University of Waikato, Hamilton, NZ
  */
 
 package com.github.fracpete.requests4j.examples;
@@ -20,10 +20,10 @@ import java.io.FileOutputStream;
 public class DownloadWekaAsStream {
 
   public static void main(String[] args) throws Exception {
-    File outputFile = new File(System.getProperty("java.io.tmpdir") + File.separator + "weka-3-9-3.zip");
+    File outputFile = new File(System.getProperty("java.io.tmpdir") + File.separator + "weka-3-9-7.zip");
     FileOutputStream fos = new FileOutputStream(outputFile);
     BufferedOutputStream bos = new BufferedOutputStream(fos, 64*1024);
-    StreamResponse r = Requests.get("https://sourceforge.net/projects/weka/files/weka-3-9/3.9.3/weka-3-9-3.zip/download")
+    StreamResponse r = Requests.get("https://sourceforge.net/projects/weka/files/weka-3-9/3.9.7/weka-3-9-7.zip/download")
       .allowRedirects(true)
       .execute(new StreamResponse(bos));
     System.out.println(r);
